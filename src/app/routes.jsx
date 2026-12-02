@@ -14,6 +14,8 @@ import PrimerMesBebePage from "../landings/primer-mes-bebe-mx/page";
 import InfeccionesRespiratoriasPage from "../landings/infecciones-respiratorias/page";
 import InfeccionesRespiratoriasGraciasPage from "../landings/infecciones-respiratorias/gracias/page";
 import InfeccionesRespiratoriasInscripcionPage from "../landings/infecciones-respiratorias/inscripcion/page";
+import AbcDelEcgPage from "../landings/abc-del-ecg/page";
+import AbcDelEcgGraciasPage from "../landings/abc-del-ecg/gracias/page";
 
 function normalizePath(pathname) {
   const normalized = pathname.toLowerCase().replace(/\/+$/, "");
@@ -91,6 +93,8 @@ register(
   ["/landings/infecciones-respiratorias/inscripcion"],
   InfeccionesRespiratoriasInscripcionPage
 );
+register(["/landings/abc-del-ecg"], AbcDelEcgPage);
+register(["/landings/abc-del-ecg/gracias"], AbcDelEcgGraciasPage);
 
 export function resolveRoute(pathname) {
   const path = normalizePath(pathname);
