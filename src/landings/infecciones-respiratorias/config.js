@@ -1,19 +1,19 @@
 export const infeccionesRespiratoriasConfig = {
   slug: "infecciones-respiratorias",
-  title: "Infecciones respiratorias pediátricas: de la A a la Z",
+  title: "Infecciones Respiratorias Pediátricas de la A a la Z",
   eventType: "Clase gratuita",
-  date: "Miércoles 18 de noviembre de 2026",
-  time: "1:00 p. m.",
-  timezone: "Hora CDMX",
+  date: "Jueves 10 de diciembre de 2026",
+  time: "9:00 a. m.",
+  timezone: "Hora del centro de México",
   modality: "100% en línea",
-  instructor: "Dr. Raúl Gustavo De Lira",
+  instructor: "Dr. Raúl Gustavo De Lira López",
   activeCampaign: {
-    formId: "390",
-    embedUrl: "https://cefincapacitacion.activehosted.com/f/embed.php?id=390",
+    formId: "419",
+    embedUrl: "https://cefincapacitacion.activehosted.com/f/embed.php?id=419",
   },
   thankYou: {
     url: "https://www.doclevelacademy.com/landings/infecciones-respiratorias/gracias",
-    whatsappUrl: "https://chat.whatsapp.com/JymDUjIXuHiBBms3tstzKC",
+    whatsappUrl: "https://chat.whatsapp.com/CrQHfW9nQqRD7bolou8tdt",
   },
   purchase: {
     productTitle: "Consulta Pediátrica: Enfoque Respiratorio",

@@ -6,8 +6,6 @@ import doclevelLogo from "../../../../public/imgs-logos/doclevel-logo-blue-cropp
 import {
   captureRespiratoryAttribution,
   configureRespiratoryMetaPixel,
-  trackRespiratoryRegistration,
-  trackRespiratoryWhatsAppJoin,
 } from "../tracking";
 import "../styles.css";
 
@@ -24,7 +22,6 @@ export default function InfeccionesRespiratoriasGraciasPage() {
     document.title = `Último paso | ${infeccionesRespiratoriasConfig.title}`;
     captureRespiratoryAttribution(window.location.search);
     configureRespiratoryMetaPixel();
-    trackRespiratoryRegistration();
   }, []);
 
   return (
@@ -36,7 +33,7 @@ export default function InfeccionesRespiratoriasGraciasPage() {
           <p className="resp-section-label">Un paso más para recibir tu acceso</p>
           <h1>Entra al grupo oficial de <span>WhatsApp.</span></h1>
           <p>Ahí compartiremos la liga, recordatorios e indicaciones de la clase.</p>
-          <a className="resp-cta" href={infeccionesRespiratoriasConfig.thankYou.whatsappUrl} target="_blank" rel="noreferrer" onClick={trackRespiratoryWhatsAppJoin}><MessageCircle aria-hidden="true" /> Unirme al grupo ahora</a>
+          <a className="resp-cta" href={infeccionesRespiratoriasConfig.thankYou.whatsappUrl} target="_blank" rel="noreferrer"><MessageCircle aria-hidden="true" /> Unirme al grupo ahora</a>
           <small><Check aria-hidden="true" /> Es el último paso para recibir los avisos de la clase.</small>
           <div className="resp-thanks-data">
             <span><CalendarDays aria-hidden="true" /> {infeccionesRespiratoriasConfig.date}</span>

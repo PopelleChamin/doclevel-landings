@@ -12,7 +12,7 @@ import {
 import doctorImage from "../../../assets/papa-primerizo/doctor-papa-primerizo.png";
 import doclevelLogo from "../../../../public/imgs-logos/doclevel-logo-blue-cropped.png";
 import { infeccionesRespiratoriasConfig } from "../config";
-import { captureRespiratoryAttribution, trackRespiratoryCheckout } from "../tracking";
+import { captureRespiratoryAttribution } from "../tracking";
 import "./styles.css";
 
 const { purchase } = infeccionesRespiratoriasConfig;
@@ -26,7 +26,7 @@ const outcomes = [
 
 function CheckoutButton({ className = "", children }) {
   return (
-    <a className={`resp-sale-cta ${className}`} href={purchase.checkoutUrl} onClick={trackRespiratoryCheckout}>
+    <a className={`resp-sale-cta ${className}`} href={purchase.checkoutUrl}>
       {children} <ArrowRight aria-hidden="true" />
     </a>
   );
