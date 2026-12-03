@@ -17,7 +17,7 @@ import {
 } from "../tracking";
 import "../styles.css";
 
-const whatsappUrl = "https://chat.whatsapp.com/GAV538TxVXQB6ywfBqmtHV";
+const whatsappUrl = "https://chat.whatsapp.com/BmCP3P8yhjaIj4S9KMYRT5";
 
 export default function AbcDelEcgGraciasPage() {
   useEffect(() => {
