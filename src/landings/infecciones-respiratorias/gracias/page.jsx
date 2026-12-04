@@ -6,6 +6,7 @@ import doclevelLogo from "../../../../public/imgs-logos/doclevel-logo-blue-cropp
 import {
   captureRespiratoryAttribution,
   configureRespiratoryMetaPixel,
+  trackRespiratoryLead,
 } from "../tracking";
 import "../styles.css";
 
@@ -22,6 +23,7 @@ export default function InfeccionesRespiratoriasGraciasPage() {
     document.title = `Último paso | ${infeccionesRespiratoriasConfig.title}`;
     captureRespiratoryAttribution(window.location.search);
     configureRespiratoryMetaPixel();
+    trackRespiratoryLead();
   }, []);
 
   return (
