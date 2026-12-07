@@ -13,7 +13,7 @@ export const infeccionesRespiratoriasConfig = {
   },
   thankYou: {
     url: "https://www.doclevelacademy.com/landings/infecciones-respiratorias/gracias",
-    whatsappUrl: "https://chat.whatsapp.com/CrQHfW9nQqRD7bolou8tdt",
+    whatsappUrl: "https://chat.whatsapp.com/Lr6F04xWo77CFGpoqDPmlq",
   },
   purchase: {
     productTitle: "Consulta Pediátrica: Enfoque Respiratorio",
